@@ -1,0 +1,23 @@
+/* Importation de Tailwind v4 */
+@import "tailwindcss";
+
+/* Configuration de ton thème MADAPARAPENTE ici */
+@theme {
+  /* On définit tes couleurs personnalisées */
+  --color-mada-sky: #0ea5e9;    /* Bleu ciel intense */
+  --color-mada-land: #166534;   /* Vert forêt */
+  --color-mada-sun: #eab308;    /* Jaune soleil */
+  --color-mada-dark: #0f172a;   /* Bleu nuit */
+
+  /* Police d'écriture */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Styles globaux */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
